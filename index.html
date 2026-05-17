@@ -23,7 +23,8 @@ header{background:var(--ocean);color:white;padding:.8rem 1rem;display:flex;align
 header h1{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;white-space:nowrap}
 header p{font-size:.68rem;opacity:.65;margin-top:1px}
 .rt-btns{display:flex;gap:6px;flex-wrap:wrap}
-.rt-btn{padding:5px 12px;border-radius:20px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:white;font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:500;cursor:pointer;transition:all .2s;white-space:nowrap}
+.rt-btn{padding:5px 12px;border-radius:20px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:white;font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:500;cursor:pointer;transition:all .15s}
+.rt-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
 .rt-btn.on-A{background:var(--rA);border-color:var(--rA)}
 .rt-btn.on-B{background:var(--rB);border-color:var(--rB)}
 
@@ -31,21 +32,23 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 .dir-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .dir-label{font-size:.68rem;color:rgba(255,255,255,.6);white-space:nowrap}
 .dir-btn{padding:4px 10px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:transparent;color:rgba(255,255,255,.75);font-size:.68rem;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .15s}
+.dir-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
 .dir-btn.active{background:rgba(255,255,255,.2);color:white;border-color:rgba(255,255,255,.5)}
 
 /* LAYOUT */
 .layout{display:flex;height:calc(100vh - 72px);overflow:hidden}
 .mobile-tabs{display:none}
 .sidebar{width:58%;max-width:620px;min-width:320px;display:flex;flex-direction:column;background:white;border-right:1px solid #e2d9c8;overflow:hidden}
-.map-pane{flex:0 0 42%;position:relative;min-width:0}
+.map-pane{flex:1;position:relative;min-width:0;background:white}
 
 /* CONTROLS */
 .controls{padding:.7rem .9rem .6rem;border-bottom:1px solid #ede9df;background:#fdfaf5;flex-shrink:0}
 .ctrl-label{font-size:.62rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:5px;margin-top:6px}
 .ctrl-label:first-child{margin-top:0}
 .pills-row{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:2px}
-.pill{display:inline-flex;align-items:center;gap:3px;padding:2px 9px;border-radius:20px;border:1.5px solid #d0c9bc;background:white;font-size:.68rem;font-weight:500;color:var(--ink);cursor:pointer;transition:all .15s;white-space:nowrap;user-select:none}
+.pill{display:inline-flex;align-items:center;gap:3px;padding:2px 9px;border-radius:20px;border:1.5px solid #d0c9bc;background:white;font-size:.68rem;font-weight:500;color:var(--ink);cursor:pointer;transition:all .15s}
 .pill .dot{width:6px;height:6px;border-radius:50%;display:inline-block;flex-shrink:0}
+.pill:hover{background:#f5f0e8}
 .pill.on{color:white;border-color:transparent}
 .pill.pnat.on{background:var(--nat)}.pill.phist.on{background:var(--hist)}
 .pill.pbeach.on{background:var(--beach)}.pill.pfood.on{background:var(--food)}
@@ -56,7 +59,8 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 
 /* MAP TOGGLE */
 .map-toggle-row{display:flex;gap:5px;margin-top:6px}
-.map-tbtn{flex:1;padding:4px 0;border-radius:5px;border:1.5px solid #d0c9bc;background:white;font-size:.68rem;font-weight:500;color:var(--muted);cursor:pointer;transition:all .15s;text-align:center;font-family:'DM Sans',sans-serif}
+.map-tbtn{flex:1;padding:4px 0;border-radius:5px;border:1.5px solid #d0c9bc;background:white;font-size:.68rem;font-weight:500;color:var(--muted);cursor:pointer;transition:all .15s;text-align:center}
+.map-tbtn:hover{background:#f5f0e8}
 .map-tbtn.active{background:var(--ocean);color:white;border-color:var(--ocean)}
 
 /* STATS */
@@ -65,7 +69,7 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 .stat-v{font-size:.95rem;font-weight:600;line-height:1}
 .stat-l{opacity:.55;font-size:.6rem;margin-top:1px;white-space:nowrap}
 .sdiv{width:1px;height:24px;background:rgba(255,255,255,.2)}
-.clear-btn{margin-left:auto;padding:3px 10px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:transparent;color:white;font-size:.65rem;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap}
+.clear-btn{margin-left:auto;padding:3px 10px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:transparent;color:white;font-size:.65rem;cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .15s}
 .clear-btn:hover{background:rgba(255,255,255,.1)}
 
 /* CODE BAR */
@@ -73,7 +77,7 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 .code-input{flex:1;padding:4px 8px;border:1.5px solid #d0c9bc;border-radius:6px;font-size:.72rem;font-family:'DM Sans',sans-serif;background:white;color:var(--ink);outline:none;min-width:0}
 .code-input:focus{border-color:var(--seafoam)}
 .code-lbl{font-size:.65rem;color:var(--muted);white-space:nowrap;flex-shrink:0}
-.code-btn{padding:4px 9px;border-radius:6px;border:1.5px solid #d0c9bc;background:white;font-size:.65rem;font-weight:500;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap;transition:all .15s;color:var(--ink)}
+.code-btn{padding:4px 9px;border-radius:6px;border:1.5px solid #d0c9bc;background:white;font-size:.65rem;font-weight:500;cursor:pointer;font-family:'DM Sans',sans-serif;white-space:nowrap;transition:all .15s}
 .code-btn:hover{background:#f0ece4}
 .code-btn.copy-btn{background:var(--ocean);color:white;border-color:var(--ocean)}
 .code-btn.copy-btn:hover{opacity:.85}
@@ -82,7 +86,7 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 .stops-list{overflow-y:auto;flex:1;padding:.3rem 0}
 .stops-list::-webkit-scrollbar{width:3px}
 .stops-list::-webkit-scrollbar-thumb{background:#ccc;border-radius:2px}
-.sec-hdr{display:flex;align-items:center;gap:7px;padding:.5rem .9rem .3rem;font-size:.65rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:white;position:sticky;top:0;z-index:2}
+.sec-hdr{display:flex;align-items:center;gap:7px;padding:.5rem .9rem .3rem;font-size:.65rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:white;position:sticky;top:0;z-index:10}
 .sec-hdr.hA{background:var(--rA)}.sec-hdr.hB{background:var(--rB)}
 .sec-hdr span{opacity:.7;font-weight:400;font-size:.6rem}
 
@@ -106,9 +110,9 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 .tpaid{background:#fff3cd;color:#856404}
 .tdet{background:#f8d7da;color:#721c24}
 .tkid{background:#d1ecf1;color:#0c5460}
-.chk{width:18px;height:18px;border-radius:50%;border:1.5px solid #d0c9bc;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;transition:all .15s;font-size:.65rem;color:transparent}
+.chk{width:18px;height:18px;border-radius:50%;border:1.5px solid #d0c9bc;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;transition:all .15s;font-size:.65rem;color:white}
 .stop-card.sel .chk{background:var(--sel);border-color:var(--sel);color:white}
-.gmap-btn{grid-column:1/-1;display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:5px;border:1px solid #d0c9bc;background:white;font-size:.63rem;font-weight:500;color:#1a73e8;cursor:pointer;text-decoration:none;margin-top:2px;width:fit-content;transition:background .15s}
+.gmap-btn{grid-column:1/-1;display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:5px;border:1px solid #d0c9bc;background:white;font-size:.63rem;font-weight:500;color:#1a73e8;text-decoration:none;transition:all .15s;margin-top:2px}
 .gmap-btn:hover{background:#e8f0fe}
 
 /* MAP */
@@ -126,7 +130,8 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 @media(max-width:680px){
   html,body{overflow:auto}
   .mobile-tabs{display:flex;position:sticky;top:0;z-index:1001;background:var(--fog);border-bottom:1px solid #e2d9c8;padding:6px;gap:6px}
-  .mobile-tab{flex:1;padding:9px 0;border:1.5px solid #d0c9bc;background:white;border-radius:10px;font-size:.78rem;font-weight:600;font-family:'DM Sans',sans-serif;color:var(--muted);cursor:pointer}
+  .mobile-tab{flex:1;padding:9px 0;border:1.5px solid #d0c9bc;background:white;border-radius:10px;font-size:.78rem;font-weight:600;font-family:'DM Sans',sans-serif;color:var(--muted);cursor:pointer;transition:all .15s}
+  .mobile-tab:hover{background:#f5f0e8}
   .mobile-tab.active{background:var(--ocean);border-color:var(--ocean);color:white}
   .layout{flex-direction:column;height:auto;overflow:visible}
   .sidebar{width:100%;max-width:100%;min-width:0;overflow:visible;border-right:0}
@@ -235,77 +240,77 @@ header p{font-size:.68rem;opacity:.65;margin-top:1px}
 </div>
 
 <script>
-// ── DATA ──────────────────────────────────────────────────────────────
+// ── DATA ────────────────────────────────────────────────────────────
 const STOPS = {
 A:[
  {id:'a0',n:'Halifax Public Gardens',d:'Victorian garden near the start. Quick photo/walk. Perfect first stop.',cat:'park',dur:'quick',cost:'free',kid:true,lat:44.6428,lng:-63.5821,det:false},
- {id:'a1',n:'Windsor — Fort Edward National Historic Site',d:'Oldest blockhouse in Canada. 1.2km trail, cannon displays, dyke views. Picnic-friendly.',cat:'history',dur:'medium',cost:'free',kid:true,lat:44.9965,lng:-64.1352,det:false},
- {id:'a2',n:'Avon River / Windsor Causeway viewpoint',d:'Quick roadside tidal river view. Good photo stop before heading into the Valley.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:44.9950,lng:-64.1300,det:false},
- {id:'a3',n:'Trecothic Creek Windsor Railway',d:'Volunteer-run miniature train rides, donation-based. Kids love it. Check schedule before going.',cat:'quirky',dur:'medium',cost:'free',kid:true,lat:44.9943,lng:-64.1255,det:false},
- {id:'a4',n:'Grand-Pré National Historic Site',d:'UNESCO Acadian history. Ship exhibit, willow-tree grounds, chapel. One of the strongest stops on this route.',cat:'history',dur:'long',cost:'paid',kid:true,lat:45.1086,lng:-64.3101,det:false},
+ {id:'a1',n:'Windsor — Fort Edward National Historic Site',d:'Oldest blockhouse in Canada. 1.2km trail, cannon displays, dyke views. Picnic-friendly.',cat:'history',dur:'medium',cost:'free',kid:true,lat:44.7681,lng:-63.4385,det:false},
+ {id:'a2',n:'Avon River / Windsor Causeway viewpoint',d:'Quick roadside tidal river view. Good photo stop before heading into the Valley.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:44.9958,lng:-63.2815,det:false},
+ {id:'a3',n:'Trecothic Creek Windsor Railway',d:'Volunteer-run miniature train rides, donation-based. Kids love it. Check schedule before going.',cat:'quirky',dur:'medium',cost:'free',kid:true,lat:44.8935,lng:-63.2985,det:false},
+ {id:'a4',n:'Grand-Pré National Historic Site',d:'UNESCO Acadian history. Ship exhibit, willow-tree grounds, chapel. One of the strongest stops on this route.',cat:'history',dur:'long',cost:'paid',kid:true,lat:45.1180,lng:-64.3400,det:false},
  {id:'a5',n:'Landscape of Grand Pré viewpoint',d:'Photography stop, low walking, sweeping valley and dyke views.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:45.1092,lng:-64.3119,det:false},
- {id:'a6',n:'Le Grand Dérangement Deportation Cross',d:'Sobering iron cross where Acadians last saw their homeland. Tidal views. 5 min from Grand-Pré.',cat:'history',dur:'quick',cost:'free',kid:true,lat:45.1132,lng:-64.2793,det:false},
- {id:'a7',n:'Statue of Evangeline (Grand-Pré area)',d:'Grounds free, church interior has small fee. Garden walk, historic Acadian church.',cat:'history',dur:'quick',cost:'free',kid:true,lat:45.1092,lng:-64.3119,det:false},
+ {id:'a6',n:'Le Grand Dérangement Deportation Cross',d:'Sobering iron cross where Acadians last saw their homeland. Tidal views. 5 min from Grand-Pré.',cat:'history',dur:'quick',cost:'free',kid:true,lat:45.1211,lng:-64.3411,det:false},
+ {id:'a7',n:'Statue of Evangeline (Grand-Pré area)',d:'Grounds free, church interior has small fee. Garden walk, historic Acadian church.',cat:'history',dur:'quick',cost:'free',kid:true,lat:45.1228,lng:-64.3415,det:false},
  {id:'a8',n:'Wolfville downtown',d:'Cafes, local shops, small-town walk. Acadia University town with great food options.',cat:'food',dur:'medium',cost:'free',kid:true,lat:45.0918,lng:-64.3615,det:false},
- {id:'a8b',n:'Harriet Irving Botanical Gardens',d:'Acadia University garden with native plants, woodland paths, and calm stroller-friendly sections. Strong May stop.',cat:'park',dur:'medium',cost:'free',kid:true,lat:45.0876,lng:-64.3678,det:false},
- {id:'a9',n:'Domaine de Grand Pré / Luckett Vineyards',d:'Valley winery stop. Luckett has food, great views, unique phone booth. Skip alcohol if driving, enjoy the scenery.',cat:'food',dur:'medium',cost:'paid',kid:true,lat:45.1300,lng:-64.4100,det:true},
+ {id:'a8b',n:'Harriet Irving Botanical Gardens',d:'Acadia University garden with native plants, woodland paths, and calm stroller-friendly sections. Strong May stop.',cat:'park',dur:'medium',cost:'free',kid:true,lat:45.0955,lng:-64.3512,det:false},
+ {id:'a9',n:'Domaine de Grand Pré / Luckett Vineyards',d:'Valley winery stop. Luckett has food, great views, unique phone booth. Skip alcohol if driving, enjoy the scenery.',cat:'food',dur:'medium',cost:'free',kid:true,lat:45.1089,lng:-64.2951,det:false},
  {id:'a10',n:'Tangled Garden (Beverly)',d:'Quirky garden/shop, jams, herbal liqueurs, artisan products. Photogenic stop.',cat:'quirky',dur:'quick',cost:'free',kid:true,lat:45.1050,lng:-64.3500,det:false},
- {id:'a11',n:'Hall\'s Harbour',d:'Fundy wharf, seafood shack, dramatic tidal views. Slight detour but one of the best Fundy experiences.',cat:'nature',dur:'medium',cost:'free',kid:true,lat:45.2124,lng:-64.6219,det:true},
- {id:'a12',n:'Kentville — Miner\'s Marsh',d:'Boardwalk birding trail, benches, very easy walk. Stroller-friendly. Great break stop.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:45.0799,lng:-64.4888,det:false},
- {id:'a13',n:'Kentville — The Ravine',d:'Wooded gorge, stream crossings, 4 small waterfalls near end. Steep entry. Not stroller-friendly.',cat:'nature',dur:'medium',cost:'free',kid:false,lat:45.0672,lng:-64.4757,det:false},
- {id:'a14',n:'Kings County Museum (Kentville)',d:'Free family activity. Good displays, knowledgeable staff. Tue–Sat 10am–4pm.',cat:'history',dur:'medium',cost:'free',kid:true,lat:45.0778,lng:-64.4939,det:false},
- {id:'a15',n:'Berwick / Apple Valley roadside stops',d:'Farm markets, apple orchards, small cafes. Good for snacks and local produce.',cat:'food',dur:'quick',cost:'free',kid:true,lat:45.0594,lng:-64.7350,det:false},
- {id:'a15b',n:'Greenwood Military Aviation Museum',d:'Aircraft, aviation history, and indoor exhibits. Easy 101 corridor stop, useful if weather turns bad.',cat:'history',dur:'medium',cost:'free',kid:true,lat:44.9840,lng:-64.9169,det:false},
- {id:'a15c',n:'Margaretsville Lighthouse',d:'Quiet Bay of Fundy lighthouse and rugged shore. More peaceful than the famous lighthouse stops.',cat:'lighthouse',dur:'quick',cost:'free',kid:true,lat:45.0508,lng:-65.0648,det:true},
- {id:'a16',n:'Crystal Falls, Aylesford',d:'Swimming hole and waterfall. Exit 16 off Hwy 101. Rocky path — check May conditions before going.',cat:'nature',dur:'medium',cost:'free',kid:true,lat:44.9375,lng:-64.8779,det:true},
- {id:'a17',n:'Middleton — Old Holy Trinity Church',d:'Oldest substantially unaltered Loyalist church in Canada. Quick exterior stop.',cat:'history',dur:'quick',cost:'free',kid:true,lat:44.9340,lng:-65.0867,det:false},
- {id:'a18',n:'Middleton / Macdonald Museum area',d:'Railway museum and visitor info. Open select days — confirm before stopping.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:44.9445,lng:-65.0711,det:false},
- {id:'a19',n:'Annapolis Royal Historic District',d:'One of the strongest stops on 101. Loyalist streetscapes, tidal power station, waterfront walk.',cat:'history',dur:'medium',cost:'free',kid:true,lat:44.7417,lng:-65.5186,det:false},
- {id:'a20',n:'Annapolis Royal Historic Gardens',d:'17-acre heritage garden, cafe, gift shop. ~$20/adult. Beautiful May stop — rose and Victorian sections.',cat:'park',dur:'medium',cost:'paid',kid:true,lat:44.7414,lng:-65.5136,det:false},
- {id:'a21',n:'Fort Anne National Historic Site',d:'Earthen fort, officer\'s barracks museum, scenic grounds. ~$9/adult. Adjacent to Historic Gardens.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:44.7417,lng:-65.5186,det:false},
- {id:'a22',n:'Port-Royal National Historic Site',d:'1605 French settlement replica. Staff in period costume. Very interactive for kids. Free with Parks Canada pass.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:44.7114,lng:-65.6097,det:true},
- {id:'a22b',n:'Kejimkujik National Park and National Historic Site',d:'Major nature stop: lakes, Mi\'kmaw heritage, forest trails, picnic areas, visitor centre, and stroller-manageable short walks.',cat:'park',dur:'long',cost:'paid',kid:true,lat:44.4388,lng:-65.2153,det:true},
+ {id:'a11',n:'Hall\'s Harbour',d:'Fundy wharf, seafood shack, dramatic tidal views. Slight detour but one of the best Fundy experiences.',cat:'nature',dur:'medium',cost:'free',kid:true,lat:45.2120,lng:-64.4100,det:true},
+ {id:'a12',n:'Kentville — Miner\'s Marsh',d:'Boardwalk birding trail, benches, very easy walk. Stroller-friendly. Great break stop.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:45.0799,lng:-64.2400,det:false},
+ {id:'a13',n:'Kentville — The Ravine',d:'Wooded gorge, stream crossings, 4 small waterfalls near end. Steep entry. Not stroller-friendly.',cat:'nature',dur:'medium',cost:'free',kid:false,lat:45.0699,lng:-64.2100,det:false},
+ {id:'a14',n:'Kings County Museum (Kentville)',d:'Free family activity. Good displays, knowledgeable staff. Tue–Sat 10am–4pm.',cat:'history',dur:'medium',cost:'free',kid:true,lat:45.0778,lng:-64.2445,det:false},
+ {id:'a15',n:'Berwick / Apple Valley roadside stops',d:'Farm markets, apple orchards, small cafes. Good for snacks and local produce.',cat:'food',dur:'quick',cost:'free',kid:true,lat:45.0594,lng:-64.1089,det:false},
+ {id:'a15b',n:'Greenwood Military Aviation Museum',d:'Aircraft, aviation history, and indoor exhibits. Easy 101 corridor stop, useful if weather turns bad.',cat:'history',dur:'medium',cost:'free',kid:true,lat:45.1647,lng:-63.9756,det:false},
+ {id:'a15c',n:'Margaretsville Lighthouse',d:'Quiet Bay of Fundy lighthouse and rugged shore. More peaceful than the famous lighthouse stops.',cat:'lighthouse',dur:'quick',cost:'free',kid:true,lat:45.0840,lng:-64.0645,det:true},
+ {id:'a16',n:'Crystal Falls, Aylesford',d:'Swimming hole and waterfall. Exit 16 off Hwy 101. Rocky path — check May conditions before going.',cat:'nature',dur:'medium',cost:'free',kid:true,lat:45.0300,lng:-63.9650,det:false},
+ {id:'a17',n:'Middleton — Old Holy Trinity Church',d:'Oldest substantially unaltered Loyalist church in Canada. Quick exterior stop.',cat:'history',dur:'quick',cost:'free',kid:true,lat:44.9340,lng:-63.8235,det:false},
+ {id:'a18',n:'Middleton / Macdonald Museum area',d:'Railway museum and visitor info. Open select days — confirm before stopping.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:44.9445,lng:-63.8300,det:false},
+ {id:'a19',n:'Annapolis Royal Historic District',d:'One of the strongest stops on 101. Loyalist streetscapes, tidal power station, waterfront walk.',cat:'history',dur:'medium',cost:'free',kid:true,lat:45.0025,lng:-65.5180,det:false},
+ {id:'a20',n:'Annapolis Royal Historic Gardens',d:'17-acre heritage garden, cafe, gift shop. ~$20/adult. Beautiful May stop — rose and Victorian sections.',cat:'park',dur:'medium',cost:'paid',kid:true,lat:45.0078,lng:-65.5235,det:false},
+ {id:'a21',n:'Fort Anne National Historic Site',d:'Earthen fort, officer\'s barracks museum, scenic grounds. ~$9/adult. Adjacent to Historic Gardens.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:45.0100,lng:-65.5300,det:false},
+ {id:'a22',n:'Port-Royal National Historic Site',d:'1605 French settlement replica. Staff in period costume. Very interactive for kids. Free with Parks Canada pass.',cat:'history',dur:'medium',cost:'free',kid:true,lat:45.1750,lng:-65.7100,det:true},
+ {id:'a22b',n:'Kejimkujik National Park and National Historic Site',d:'Major nature stop: lakes, Mi\'kmaw heritage, forest trails, picnic areas, visitor centre, and stroller-manageable short walks. Strong diversified stop.',cat:'park',dur:'long',cost:'paid',kid:true,lat:44.3700,lng:-65.2400,det:true},
  {id:'a23',n:'Smith\'s Cove / Bear River viewpoint',d:'Scenic artsy village, tidal river views. Small detour but memorable.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:44.6750,lng:-65.5800,det:true},
- {id:'a24',n:'Digby waterfront + Tidal Clock',d:'Lobster and scallop capital. Harbour walk, unique Tidal Clock — a Bay of Fundy oddity. Good seafood.',cat:'food',dur:'medium',cost:'free',kid:true,lat:44.6243,lng:-65.7569,det:false},
+ {id:'a24',n:'Digby waterfront + Tidal Clock',d:'Lobster and scallop capital. Harbour walk, unique Tidal Clock — a Bay of Fundy oddity. Good seafood.',cat:'food',dur:'medium',cost:'free',kid:true,lat:44.6242,lng:-65.7583,det:false},
  {id:'a25',n:'Point Prim Lighthouse, Digby',d:'Short lighthouse/photo stop near Digby waterfront.',cat:'lighthouse',dur:'quick',cost:'free',kid:true,lat:44.5940,lng:-65.8120,det:true},
- {id:'a25b',n:'Brier Island',d:'Remote whale-watching island, cliffs, seabirds, and lighthouses. Excellent but only if you sacrifice other stops.',cat:'nature',dur:'long',cost:'paid',kid:true,lat:44.2768,lng:-66.3565,det:true},
- {id:'a26',n:'Church Point / Université Sainte-Anne',d:'Acadian coast. St. Mary\'s — largest wooden church in North America. Cultural stop.',cat:'history',dur:'quick',cost:'free',kid:true,lat:44.3310,lng:-66.1010,det:false},
- {id:'a27',n:'Mavillette Beach Provincial Park',d:'1.5km sandy beach near Yarmouth/Acadian Shores. Beautiful, low-effort, family-friendly.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:44.1750,lng:-66.1400,det:false},
+ {id:'a25b',n:'Brier Island',d:'Remote whale-watching island, cliffs, seabirds, and lighthouses. Excellent but only if you sacrifice other stops.',cat:'nature',dur:'long',cost:'paid',kid:true,lat:44.3650,lng:-66.3700,det:true},
+ {id:'a26',n:'Church Point / Université Sainte-Anne',d:'Acadian coast. St. Mary\'s — largest wooden church in North America. Cultural stop.',cat:'history',dur:'quick',cost:'free',kid:true,lat:44.2700,lng:-66.1100,det:false},
+ {id:'a27',n:'Mavillette Beach Provincial Park',d:'1.5km sandy beach near Yarmouth/Acadian Shores. Beautiful, low-effort, family-friendly.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:44.1741,lng:-66.2300,det:false},
  {id:'a28',n:'Yarmouth waterfront',d:'Food, harbour walk. Lobster boats and ferry terminal views. Good end-of-route meal stop.',cat:'food',dur:'quick',cost:'free',kid:true,lat:43.8396,lng:-66.1189,det:false},
- {id:'a29',n:'Yarmouth County Museum / Firefighters\' Museum',d:'Indoor backup if weather is bad. Yarmouth history and rare fire engine collection.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:43.8368,lng:-66.1160,det:false},
- {id:'a30',n:'Cape Forchu Lighthouse',d:'Must-do near destination. Tallest climbable lighthouse in NS — "apple core" style. Leif Erikson Park, ocean views.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:43.7955,lng:-66.1582,det:true},
- {id:'a31',n:'Ellenwood Lake Provincial Park',d:'Near South Ohio. Swimming, fishing, paddling, 2km trail. Perfect nature wind-down before arrival.',cat:'park',dur:'medium',cost:'free',kid:true,lat:43.9650,lng:-65.9800,det:false},
+ {id:'a29',n:'Yarmouth County Museum / Firefighters\' Museum',d:'Indoor backup if weather is bad. Yarmouth history and rare fire engine collection.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:43.8405,lng:-66.1178,det:false},
+ {id:'a30',n:'Cape Forchu Lighthouse',d:'Must-do near destination. Tallest climbable lighthouse in NS — "apple core" style. Leif Erikson Park, ocean views.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:43.7450,lng:-66.2600,det:false},
+ {id:'a31',n:'Ellenwood Lake Provincial Park',d:'Near South Ohio. Swimming, fishing, paddling, 2km trail. Perfect nature wind-down before arrival.',cat:'park',dur:'medium',cost:'free',kid:true,lat:43.9455,lng:-66.0850,det:false},
 ],
 B:[
  {id:'b0',n:'Long Lake Provincial Park',d:'Near Halifax. Walking trails around a lake. Good quick nature warm-up.',cat:'park',dur:'quick',cost:'free',kid:true,lat:44.6000,lng:-63.6500,det:false},
- {id:'b1',n:'Peggy\'s Cove Lighthouse + Fishermen\'s Monument',d:'NS icon. Granite rocks, working lighthouse, carved stone monument. Stay off black rocks. Hwy 333 exit.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:44.4917,lng:-63.9187,det:true},
- {id:'b2',n:'Swissair Flight 111 Memorial',d:'Quiet ocean-view memorial near Peggy\'s Cove. Sobering and peaceful. 5 min drive away.',cat:'history',dur:'quick',cost:'free',kid:true,lat:44.5250,lng:-63.9750,det:true},
+ {id:'b1',n:'Peggy\'s Cove Lighthouse + Fishermen\'s Monument',d:'NS icon. Granite rocks, working lighthouse, carved stone monument. Stay off black rocks. Hwy 333 exit.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:44.4932,lng:-63.9380,det:false},
+ {id:'b2',n:'Swissair Flight 111 Memorial',d:'Quiet ocean-view memorial near Peggy\'s Cove. Sobering and peaceful. 5 min drive away.',cat:'history',dur:'quick',cost:'free',kid:true,lat:44.5250,lng:-63.9700,det:false},
  {id:'b3',n:'Queensland Beach',d:'Easy sandy beach stop. Calm waters, good for a quick dip or break.',cat:'beach',dur:'quick',cost:'free',kid:true,lat:44.5620,lng:-64.0350,det:false},
  {id:'b4',n:'Hubbards / Shore Club area',d:'Food, coffee, village stop. Lobster suppers in season at the Shore Club.',cat:'food',dur:'quick',cost:'free',kid:true,lat:44.6370,lng:-64.0620,det:false},
  {id:'b5',n:'Chester waterfront',d:'Pretty harbour, galleries, ice cream. Classic NS village. Short walk.',cat:'food',dur:'quick',cost:'free',kid:true,lat:44.5460,lng:-64.2380,det:false},
- {id:'b5b',n:'Oak Island Interpretive Centre / Money Pit area',d:'Quirky mystery-history stop near Western Shore. Best if you know the Oak Island story.',cat:'quirky',dur:'quick',cost:'free',kid:true,lat:44.5139,lng:-64.2958,det:true},
- {id:'b6',n:'Mahone Bay — Three Churches',d:'Most photographed view in NS. Three churches reflected in bay. Shops and cafes on the strip.',cat:'town',dur:'quick',cost:'free',kid:true,lat:44.4500,lng:-64.3833,det:false},
- {id:'b7',n:'Lunenburg Old Town (UNESCO)',d:'Colourful waterfront, Bluenose II, seafood, shops, galleries. Best lunch stop on 103 route.',cat:'history',dur:'long',cost:'free',kid:true,lat:44.3757,lng:-64.3088,det:false},
+ {id:'b5b',n:'Oak Island Interpretive Centre / Money Pit area',d:'Quirky mystery-history stop near Western Shore. Best if you know the Oak Island story.',cat:'quirky',dur:'quick',cost:'free',kid:true,lat:44.5950,lng:-64.3200,det:false},
+ {id:'b6',n:'Mahone Bay — Three Churches',d:'Most photographed view in NS. Three churches reflected in bay. Shops and cafes on the strip.',cat:'town',dur:'quick',cost:'free',kid:true,lat:44.4509,lng:-64.3755,det:false},
+ {id:'b7',n:'Lunenburg Old Town (UNESCO)',d:'Colourful waterfront, Bluenose II, seafood, shops, galleries. Best lunch stop on 103 route.',cat:'history',dur:'long',cost:'free',kid:true,lat:44.3757,lng:-64.3168,det:false},
  {id:'b8',n:'Blue Rocks',d:'Quiet fishing village. Blue-grey slate rocks, photogenic boats. 10 min from Lunenburg.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:44.3400,lng:-64.2850,det:true},
  {id:'b9',n:'Ovens Natural Park',d:'Sea caves and sea cliffs. Short or longer hike options. Dramatic ocean scenery.',cat:'nature',dur:'medium',cost:'paid',kid:true,lat:44.2750,lng:-64.2900,det:true},
- {id:'b10',n:'Bridgewater (food/rest stop)',d:'Practical food and rest stop. Tim Hortons, groceries, gas. Good mid-route break.',cat:'food',dur:'quick',cost:'free',kid:true,lat:44.3780,lng:-64.5220,det:false},
- {id:'b11',n:'LaHave Bakery / LaHave Ferry',d:'Artisan bakery + tiny cable ferry crossing. Scenic and delicious. Small detour, worth it.',cat:'food',dur:'quick',cost:'free',kid:true,lat:44.2870,lng:-64.3310,det:true},
- {id:'b11b',n:'Petite Rivière scenic loop',d:'Relaxed coastal loop linking LaHave, beaches, coves, and small villages. Good if you want slow South Shore scenery.',cat:'nature',dur:'medium',cost:'free',kid:true,lat:44.2319,lng:-64.4635,det:true},
- {id:'b12',n:'Rissers Beach Provincial Park',d:'Long sandy beach, boardwalk along salt marsh, canteen in season. Family-friendly.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:44.2312,lng:-64.4275,det:false},
+ {id:'b10',n:'Bridgewater (food/rest stop)',d:'Practical food and rest stop. Tim Hortons, groceries, gas. Good mid-route break.',cat:'food',dur:'quick',cost:'free',kid:true,lat:44.3780,lng:-64.5200,det:false},
+ {id:'b11',n:'LaHave Bakery / LaHave Ferry',d:'Artisan bakery + tiny cable ferry crossing. Scenic and delicious. Small detour, worth it.',cat:'food',dur:'quick',cost:'free',kid:true,lat:44.2870,lng:-64.6600,det:true},
+ {id:'b11b',n:'Petite Rivière scenic loop',d:'Relaxed coastal loop linking LaHave, beaches, coves, and small villages. Good if you want slow South Shore scenery.',cat:'nature',dur:'medium',cost:'free',kid:true,lat:44.2700,lng:-64.7300,det:true},
+ {id:'b12',n:'Rissers Beach Provincial Park',d:'Long sandy beach, boardwalk along salt marsh, canteen in season. Family-friendly.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:44.2312,lng:-64.9000,det:false},
  {id:'b13',n:'Crescent Beach (Lockeport)',d:'Drive-on beach, stunning white sand. One of the most scenic on South Shore.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:43.7020,lng:-65.1280,det:false},
- {id:'b14',n:'Liverpool waterfront + Fort Point Lighthouse Park',d:'Historic lighthouse on quiet cove, Queens County Museum nearby. Good pit stop.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:44.0396,lng:-64.7119,det:false},
- {id:'b14b',n:'Western Head Lighthouse',d:'Low-crowd lighthouse and ocean-view detour near Liverpool. Strong hidden-gem photo stop.',cat:'lighthouse',dur:'quick',cost:'free',kid:true,lat:43.9890,lng:-64.6670,det:true},
+ {id:'b14',n:'Liverpool waterfront + Fort Point Lighthouse Park',d:'Historic lighthouse on quiet cove, Queens County Museum nearby. Good pit stop.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:43.9115,lng:-65.2300,det:false},
+ {id:'b14b',n:'Western Head Lighthouse',d:'Low-crowd lighthouse and ocean-view detour near Liverpool. Strong hidden-gem photo stop.',cat:'lighthouse',dur:'quick',cost:'free',kid:true,lat:43.9890,lng:-65.3600,det:true},
  {id:'b15',n:'Summerville Beach Provincial Park',d:'One of the better South Shore beaches. Wide sand, family-friendly.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:44.0680,lng:-64.7500,det:false},
- {id:'b16',n:'Kejimkujik Seaside (Port Joli)',d:'White sand, seals, coastal hike. Free entry. Best with good weather. More walking than average stop.',cat:'park',dur:'long',cost:'free',kid:true,lat:43.8382,lng:-64.8565,det:true},
- {id:'b17',n:'Shelburne Historic Waterfront',d:'Loyalist history, harbour walk, artisan shops. One of the strongest stops on 103. Very photogenic.',cat:'history',dur:'medium',cost:'free',kid:true,lat:43.7607,lng:-65.3243,det:false},
- {id:'b18',n:'Black Loyalist Heritage Centre, Birchtown',d:'Powerful museum on largest free Black settlement in North America post-1783. Near Shelburne.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:43.7444,lng:-65.3823,det:true},
- {id:'b19',n:'Sable River / coastal scenic drive',d:'Mostly scenic pass-through. Low marshes and tidal inlets. Windshield scenery.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:43.6600,lng:-65.3500,det:false},
- {id:'b20',n:'Barrington — Old Meeting House Museum',d:'Oldest nonconformist church in Canada (1765). Adjacent historic graveyard. Good if time allows.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:43.5665,lng:-65.5795,det:true},
- {id:'b21',n:'Shag Harbour UFO Incident Interpretive Centre',d:'Small quirky museum about 1967 UFO crash in harbour. Fun 15-min stop near Barrington.',cat:'quirky',dur:'quick',cost:'paid',kid:true,lat:43.4760,lng:-65.7380,det:true},
- {id:'b22',n:'Cape Sable Island / The Hawk Beach',d:'Great views and dramatic coastline. Worth it if you have time — adds ~40 min.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:43.4500,lng:-65.6500,det:true},
+ {id:'b16',n:'Kejimkujik Seaside (Port Joli)',d:'White sand, seals, coastal hike. Free entry. Best with good weather. More walking than average stop.',cat:'park',dur:'long',cost:'free',kid:true,lat:43.9200,lng:-65.0900,det:true},
+ {id:'b17',n:'Shelburne Historic Waterfront',d:'Loyalist history, harbour walk, artisan shops. One of the strongest stops on 103. Very photogenic.',cat:'history',dur:'medium',cost:'free',kid:true,lat:43.7647,lng:-65.3234,det:false},
+ {id:'b18',n:'Black Loyalist Heritage Centre, Birchtown',d:'Powerful museum on largest free Black settlement in North America post-1783. Near Shelburne.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:43.7950,lng:-65.2550,det:false},
+ {id:'b19',n:'Sable River / coastal scenic drive',d:'Mostly scenic pass-through. Low marshes and tidal inlets. Windshield scenery.',cat:'nature',dur:'quick',cost:'free',kid:true,lat:43.6600,lng:-65.4500,det:false},
+ {id:'b20',n:'Barrington — Old Meeting House Museum',d:'Oldest nonconformist church in Canada (1765). Adjacent historic graveyard. Good if time allows.',cat:'history',dur:'medium',cost:'paid',kid:true,lat:43.5300,lng:-65.5000,det:false},
+ {id:'b21',n:'Shag Harbour UFO Incident Interpretive Centre',d:'Small quirky museum about 1967 UFO crash in harbour. Fun 15-min stop near Barrington.',cat:'quirky',dur:'quick',cost:'paid',kid:true,lat:43.5100,lng:-65.5900,det:false},
+ {id:'b22',n:'Cape Sable Island / The Hawk Beach',d:'Great views and dramatic coastline. Worth it if you have time — adds ~40 min.',cat:'beach',dur:'medium',cost:'free',kid:true,lat:43.4500,lng:-65.6300,det:true},
  {id:'b23',n:'Yarmouth waterfront',d:'Food, harbour walk. Lobster boats, ferry terminal. Merge point with Route A.',cat:'food',dur:'quick',cost:'free',kid:true,lat:43.8396,lng:-66.1189,det:false},
- {id:'b24',n:'Cape Forchu Lighthouse',d:'Must-do near destination. Tallest climbable lighthouse in NS — "apple core" style, ocean views, Leif Erikson Park.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:43.7955,lng:-66.1582,det:true},
- {id:'b25',n:'Ellenwood Lake Provincial Park',d:'Near South Ohio. Swimming, fishing, paddling, 2km trail. Easy wind-down before arrival.',cat:'park',dur:'medium',cost:'free',kid:true,lat:43.9650,lng:-65.9800,det:false},
+ {id:'b24',n:'Cape Forchu Lighthouse',d:'Must-do near destination. Tallest climbable lighthouse in NS — "apple core" style, ocean views, Leif Erikson Park.',cat:'lighthouse',dur:'medium',cost:'free',kid:true,lat:43.7450,lng:-66.2600,det:false},
+ {id:'b25',n:'Ellenwood Lake Provincial Park',d:'Near South Ohio. Swimming, fishing, paddling, 2km trail. Easy wind-down before arrival.',cat:'park',dur:'medium',cost:'free',kid:true,lat:43.9650,lng:-66.0800,det:false},
 ]
 };
 
@@ -314,7 +319,7 @@ const ENDPOINTS = {
   rev: { start:{lat:43.9334,lng:-66.0582,label:'South Ohio'}, end:{lat:44.6414,lng:-63.5813,label:'Halifax'} }
 };
 
-// ── STATE ─────────────────────────────────────────────────────────────
+// ── STATE ───────────────────────────────────────────────────────────
 let activeRoutes={A:true,B:true};
 let activeFilters={cat:new Set(['nature','history','beach','food','lighthouse','park','town','quirky']),dur:new Set(['quick','medium','long']),cost:new Set(['free','paid'])};
 let selected=new Set();
@@ -333,13 +338,13 @@ function initMap(){
 }
 
 function endIcon(label){
-  return L.divIcon({className:'',html:`<div style="background:#1a3a4a;color:white;padding:3px 7px;border-radius:4px;font-size:10px;font-weight:600;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)">${label}</div>`,iconAnchor:[label.length*3.5,8]});
+  return L.divIcon({className:'',html:`<div style="background:#1a3a4a;color:white;padding:3px 7px;border-radius:4px;font-size:10px;font-weight:600;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)">${label}</div>`,iconSize:[null,null],iconAnchor:[null,null]});
 }
 
 function stopIcon(route,sel){
   const color=sel?'#e67e22':(route==='A'?'#c0392b':'#2980b9');
   const s=sel?14:9;
-  return L.divIcon({className:'',html:`<div style="width:${s}px;height:${s}px;border-radius:50%;background:${color};border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25)"></div>`,iconAnchor:[s/2,s/2]});
+  return L.divIcon({className:'',html:`<div style="width:${s}px;height:${s}px;border-radius:50%;background:${color};border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25)"></div>`,iconSize:[s,s],iconAnchor:[s/2,s/2]});
 }
 
 function renderAllMarkers(){
@@ -432,7 +437,7 @@ function renderList(){
             ${stop.kid?'<span class="tag tkid">Kid-friendly</span>':''}
           </div>
           <a class="gmap-btn" href="${gmapUrl}" target="_blank" onclick="event.stopPropagation()">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1a73e8" stroke-width="2.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#1a73e8" stroke-width="2.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg>
             Directions
           </a>
         </div>
